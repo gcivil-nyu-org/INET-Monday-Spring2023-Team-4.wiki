@@ -1,3 +1,5 @@
+# High-Level Context Diagram
+
 # User Personas
 
 1. Personal composter - drops off personal- or family-amount size of food scraps at a drop-off site 1-3x a week 
