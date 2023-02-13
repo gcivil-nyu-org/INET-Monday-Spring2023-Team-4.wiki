@@ -50,3 +50,7 @@
 - Give streak based on input
 - Be able to share with other social media apps
 - Have educational videos about the compost
+
+### Moderation
+
+- 
