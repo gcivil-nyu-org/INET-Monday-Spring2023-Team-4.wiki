@@ -11,8 +11,6 @@
     2. Option to give free compost back to the community 
 4. Small business composter - wants to donate food scraps and be contacted by a compost acceptor
 
-**Orange shows up on the map
-
 # Epics
 
 ### Account Registration & Management
