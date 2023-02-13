@@ -13,49 +13,6 @@
 
 **Orange shows up on the map
 
-# **User Stories**
-
-As a personal composter, I want to see all the locations near me that will accept my food scraps (i.e. NYC Sanitation community sites, Smart bins, small- and large-scale compost acceptors) 
-
-As a personal composter, I want to be able to specify the type of food waste I want to dispose of and see only the locations that match my criteria.  
-
-- same for the rating (e.g. show only compost acceptors with ratings of 4 or higher)
-- same for acceptor type (e.g. show only Smart bins and small-scale acceptors)
-
-As a personal composter, I want to keep track of my composting activity.
-
-As a personal composter, I want to have a user profile with a photo, an about me section, and an activity log. 
-
-As a personal composter, I want to view and follow the user profiles of other composters. 
-
-As a personal composter, I want to reach out to a compost acceptor and schedule a drop-off of my food scraps. 
-
-As a personal composter, I want to get directions to my chosen composting site.
-
-As a personal composter, I want to see the ratings of compost acceptors. 
-
-As a personal composter, I want to rate my experience exchanging compost with an acceptor. 
-
-As a personal composter, I want to find out where I can get free compost for my plants. 
-
-As a small-scale compost acceptor, I want to be contacted by community members looking to dispose of their food scraps. 
-
-As a small-scale compost acceptor, I want to see the ratings of composters that contact me. 
-
-As a small-scale compost acceptor, I want to rate my experience exchanging compost with a composter. 
-
-As a small-scale compost acceptor, I should be able to register as such and show myself on the map/list.
-
-As a small-scale compost acceptor, I can specify the types and amount of items that I accept as compost.
-
-As a small-scale compost acceptor, I should be able to list my capacity/availiabilty to accept.
-
-As a small-scale compost acceptor, I can toggle myself between different status e.g. actively asking for compost or temporarily pause.
-
-As a large-scale compost acceptor, I should be able to register my organization as such.
-
-As a large-scale compost acceptor, there should be a 2C portol for me to contact composter with larger capacity.
-
 # Epics
 
 ### Account Registration & Management
