@@ -1,6 +1,6 @@
 # High-Level Context Diagram
 
-![swe drawio](https://user-images.githubusercontent.com/55351107/218532962-eee072b6-a136-417e-b6e9-60b1ba429b96.png)
+![swe drawio](https://user-images.githubusercontent.com/55351107/218538608-ca500302-262f-4864-876e-cd6601bf3e40.png)
 
 # User Personas
 
