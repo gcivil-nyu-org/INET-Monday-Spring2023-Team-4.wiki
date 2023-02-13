@@ -1,5 +1,8 @@
 # High-Level Context Diagram
 
+![test](https://user-images.githubusercontent.com/55351107/218361908-e603b8eb-5328-431b-9e6d-e723b3c8573d.png)
+
+
 # User Personas
 
 1. Personal composter - drops off personal- or family-amount size of food scraps at a drop-off site 1-3x a week 
