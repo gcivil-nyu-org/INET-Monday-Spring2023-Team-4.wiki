@@ -37,7 +37,7 @@
 - Able to click on the bin/pickup and choose to turn on/off notification about the bin/pickup location
 - When the bin is selected to open them, direct the user to the appropriate app
 
-### Host Donor Connection
+### Composter/Acceptor Connection
 
 - Chat function to connect host and donor
 - Host should be able to post that one is collecting compost. The post should include the location, time, and the type of compost one is accepting
