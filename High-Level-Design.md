@@ -1,6 +1,5 @@
 # High-Level Context Diagram
 
-![](test.png)
 
 
 # User Personas
