@@ -4,6 +4,7 @@
 
 
 ## Search and Browse
+![](https://i.imgur.com/tTghlad.png)
 
 ## Composter/Acceptor Connection
 
